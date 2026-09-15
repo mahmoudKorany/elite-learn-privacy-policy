@@ -1,0 +1,1084 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" id="html-root">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy | Elite Learn - سياسة الخصوصية</title>
+  <meta name="description" content="Official Privacy Policy for Elite Learn mobile application. Learn how we protect student privacy and secure educational content.">
+  <meta name="keywords" content="Elite Learn, Privacy Policy, سياسة الخصوصية, e-learning, mobile app">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="logo.svg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #07416b;
+      --primary-hover: #052f4d;
+      --primary-light: #e8f4fc;
+      --accent: #00adef;
+      --accent-glow: rgba(0, 173, 239, 0.18);
+      --dark: #0f172a;
+      --gray-900: #1e293b;
+      --gray-700: #334155;
+      --gray-600: #475569;
+      --gray-500: #64748b;
+      --gray-300: #cbd5e1;
+      --gray-200: #e2e8f0;
+      --gray-100: #f1f5f9;
+      --gray-50: #f8fafc;
+      --white: #ffffff;
+      --success: #10b981;
+      --warning: #f59e0b;
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.06);
+      --shadow-md: 0 4px 16px rgba(7, 65, 107, 0.07);
+      --shadow-lg: 0 12px 32px rgba(7, 65, 107, 0.12);
+      --transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--gray-50);
+      color: var(--gray-700);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    html[dir="rtl"] body {
+      font-family: 'Cairo', sans-serif;
+    }
+
+    /* Header & Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--gray-200);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .header-container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--dark);
+    }
+
+    .brand-logo {
+      height: 42px;
+      width: auto;
+      display: block;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--primary);
+      letter-spacing: -0.01em;
+    }
+
+    .brand-sub {
+      font-size: 0.75rem;
+      color: var(--gray-500);
+      font-weight: 500;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      border-radius: 9999px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      transition: var(--transition);
+      border: 1px solid transparent;
+      font-family: inherit;
+    }
+
+    .btn-lang {
+      background: var(--gray-100);
+      color: var(--gray-700);
+      border-color: var(--gray-200);
+    }
+
+    .btn-lang:hover {
+      background: var(--white);
+      border-color: var(--accent);
+      color: var(--primary);
+      box-shadow: 0 2px 8px var(--accent-glow);
+    }
+
+    .btn-print {
+      background: transparent;
+      color: var(--gray-600);
+      border-color: var(--gray-200);
+    }
+
+    .btn-print:hover {
+      background: var(--white);
+      color: var(--primary);
+    }
+
+    .btn-site {
+      background: var(--primary);
+      color: var(--white);
+    }
+
+    .btn-site:hover {
+      background: var(--primary-hover);
+      box-shadow: 0 4px 12px rgba(7, 65, 107, 0.25);
+    }
+
+    /* Hero Banner */
+    .hero {
+      background: linear-gradient(135deg, #07416b 0%, #0a568c 60%, #00adef 100%);
+      color: var(--white);
+      padding: 56px 24px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(255,255,255,0.08) 0%, transparent 65%);
+      pointer-events: none;
+    }
+
+    .hero-content {
+      max-width: 800px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      backdrop-filter: blur(8px);
+      padding: 6px 14px;
+      border-radius: 9999px;
+      font-size: 0.825rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+      letter-spacing: 0.02em;
+    }
+
+    .hero-title {
+      font-size: 2.5rem;
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 12px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-desc {
+      font-size: 1.1rem;
+      opacity: 0.92;
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+
+    .hero-meta {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      font-size: 0.85rem;
+      opacity: 0.8;
+      flex-wrap: wrap;
+    }
+
+    .hero-meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Main Content Container */
+    .container {
+      max-width: 1100px;
+      margin: -32px auto 60px;
+      padding: 0 20px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .layout-grid {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    /* Sidebar / Table of Contents */
+    .sidebar {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--gray-200);
+      position: sticky;
+      top: 90px;
+    }
+
+    .sidebar-title {
+      font-size: 0.875rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--gray-500);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .toc-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .toc-link {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+      color: var(--gray-600);
+      text-decoration: none;
+      font-size: 0.875rem;
+      font-weight: 500;
+      transition: var(--transition);
+    }
+
+    .toc-link:hover {
+      background: var(--primary-light);
+      color: var(--primary);
+    }
+
+    .toc-num {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--gray-100);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--primary);
+      flex-shrink: 0;
+    }
+
+    .toc-link:hover .toc-num {
+      background: var(--accent);
+      color: var(--white);
+    }
+
+    /* Content Cards */
+    .content-area {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .policy-card {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 32px;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--gray-200);
+      transition: var(--transition);
+      scroll-margin-top: 100px;
+    }
+
+    .policy-card:hover {
+      box-shadow: var(--shadow-lg);
+      border-color: rgba(0, 173, 239, 0.3);
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--gray-100);
+    }
+
+    .card-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--primary-light);
+      color: var(--primary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      flex-shrink: 0;
+    }
+
+    .card-title {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--dark);
+      letter-spacing: -0.01em;
+    }
+
+    .card-body {
+      font-size: 1rem;
+      color: var(--gray-700);
+      line-height: 1.8;
+    }
+
+    .card-body p {
+      margin-bottom: 14px;
+    }
+
+    .card-body p:last-child {
+      margin-bottom: 0;
+    }
+
+    .feature-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin: 16px 0;
+    }
+
+    .feature-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px 16px;
+      background: var(--gray-50);
+      border-radius: var(--radius-sm);
+      border-left: 3px solid var(--accent);
+    }
+
+    html[dir="rtl"] .feature-item {
+      border-left: none;
+      border-right: 3px solid var(--accent);
+    }
+
+    .feature-bullet {
+      color: var(--accent);
+      font-size: 1.1rem;
+      line-height: 1.5;
+    }
+
+    /* Highlight Banner Box */
+    .callout {
+      background: linear-gradient(135deg, rgba(7, 65, 107, 0.04) 0%, rgba(0, 173, 239, 0.08) 100%);
+      border: 1px solid rgba(0, 173, 239, 0.25);
+      border-radius: var(--radius-sm);
+      padding: 16px 20px;
+      margin: 16px 0;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .callout-icon {
+      font-size: 1.5rem;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .callout-text {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    /* Contact Card */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 18px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 16px;
+      background: var(--gray-50);
+      border-radius: var(--radius-sm);
+      text-decoration: none;
+      color: var(--gray-700);
+      border: 1px solid var(--gray-200);
+      transition: var(--transition);
+    }
+
+    .contact-item:hover {
+      border-color: var(--accent);
+      background: var(--white);
+      box-shadow: 0 4px 12px var(--accent-glow);
+      color: var(--primary);
+      transform: translateY(-2px);
+    }
+
+    .contact-item-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--white);
+      color: var(--primary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .contact-item-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .contact-label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: var(--gray-500);
+    }
+
+    .contact-value {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--dark);
+    }
+
+    /* Footer */
+    footer {
+      background: var(--white);
+      border-top: 1px solid var(--gray-200);
+      padding: 40px 24px;
+      text-align: center;
+      margin-top: 60px;
+    }
+
+    .footer-content {
+      max-width: 800px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 20px;
+      list-style: none;
+      font-size: 0.875rem;
+    }
+
+    .footer-links a {
+      color: var(--gray-600);
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .footer-links a:hover {
+      color: var(--primary);
+    }
+
+    .footer-copy {
+      font-size: 0.85rem;
+      color: var(--gray-500);
+    }
+
+    /* Language content toggle */
+    .lang-en, .lang-ar {
+      display: block;
+    }
+
+    html[lang="ar"] .lang-en {
+      display: none !important;
+    }
+
+    html[lang="en"] .lang-ar {
+      display: none !important;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .layout-grid {
+        grid-template-columns: 1fr;
+      }
+      .sidebar {
+        display: none;
+      }
+      .hero-title {
+        font-size: 2rem;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .header-container {
+        padding: 12px 16px;
+      }
+      .hero {
+        padding: 40px 16px;
+      }
+      .hero-title {
+        font-size: 1.65rem;
+      }
+      .hero-desc {
+        font-size: 0.95rem;
+      }
+      .policy-card {
+        padding: 22px 18px;
+      }
+      .card-title {
+        font-size: 1.15rem;
+      }
+      .btn-print {
+        display: none;
+      }
+    }
+
+    /* Print Stylesheet */
+    @media print {
+      header, .sidebar, .btn, .hero-badge, footer {
+        display: none !important;
+      }
+      body {
+        background: #fff;
+        color: #000;
+      }
+      .container {
+        margin: 0;
+        max-width: 100%;
+        padding: 0;
+      }
+      .hero {
+        background: none;
+        color: #000;
+        padding: 20px 0;
+      }
+      .hero-title {
+        color: #07416b;
+      }
+      .policy-card {
+        box-shadow: none;
+        border: 1px solid #ddd;
+        break-inside: avoid;
+        margin-bottom: 20px;
+        padding: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="header-container">
+      <a href="https://elite-e-learn-app-front.vercel.app/" target="_blank" rel="noopener noreferrer" class="brand">
+        <img src="logo.svg" alt="Elite Learn Logo" class="brand-logo">
+        <div class="brand-text">
+          <span class="brand-title">Elite Learn</span>
+          <span class="brand-sub lang-en">Educational Companion</span>
+          <span class="brand-sub lang-ar">المنصة التعليمية الشاملة</span>
+        </div>
+      </a>
+
+      <div class="header-actions">
+        <!-- Language Switch Button -->
+        <button id="langToggleBtn" class="btn btn-lang" onclick="toggleLanguage()">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+          <span id="langBtnText">العربية</span>
+        </button>
+
+        <!-- Print Button -->
+        <button class="btn btn-print" onclick="window.print()" title="Print Policy">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 6 2 18 2 18 9"></polyline>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <rect x="6" y="14" width="12" height="8"></rect>
+          </svg>
+          <span class="lang-en">Print</span>
+          <span class="lang-ar">طباعة</span>
+        </button>
+
+        <!-- Official Website Button -->
+        <a href="https://elite-e-learn-app-front.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-site">
+          <span class="lang-en">Visit Website</span>
+          <span class="lang-ar">الموقع الرسمي</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+            <polyline points="15 3 21 3 21 9"></polyline>
+            <line x1="10" y1="14" x2="21" y2="3"></line>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+        </svg>
+        <span class="lang-en">Official Application Policy</span>
+        <span class="lang-ar">الوثيقة الرسمية لسياسة الخصوصية</span>
+      </div>
+      
+      <h1 class="hero-title lang-en">Privacy Policy</h1>
+      <h1 class="hero-title lang-ar">سياسة الخصوصية</h1>
+
+      <p class="hero-desc lang-en">
+        How Elite Learn protects student privacy, handles user data, and ensures a secure educational experience.
+      </p>
+      <p class="hero-desc lang-ar">
+        كيف تحمي منصة إيليت ليرن خصوصية الطلاب وتتعامل مع بيانات المستخدمين لضمان تجربة تعليمية آمنة وموثوقة.
+      </p>
+
+      <div class="hero-meta">
+        <span class="hero-meta-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          <span class="lang-en">Last updated: September 15, 2026</span>
+          <span class="lang-ar">آخر تحديث: ١٥ سبتمبر ٢٠٢٦</span>
+        </span>
+        <span class="hero-meta-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"></path></svg>
+          <span class="lang-en">Google Play & App Store Compliant</span>
+          <span class="lang-ar">متوافق مع معايير Google Play و App Store</span>
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Container -->
+  <main class="container">
+    <div class="layout-grid">
+      
+      <!-- Sidebar / Table of Contents -->
+      <aside class="sidebar">
+        <div class="sidebar-title">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="8" y1="6" x2="21" y2="6"></line>
+            <line x1="8" y1="12" x2="21" y2="12"></line>
+            <line x1="8" y1="18" x2="21" y2="18"></line>
+            <line x1="3" y1="6" x2="3.01" y2="6"></line>
+            <line x1="3" y1="12" x2="3.01" y2="12"></line>
+            <line x1="3" y1="18" x2="3.01" y2="18"></line>
+          </svg>
+          <span class="lang-en">Sections</span>
+          <span class="lang-ar">أقسام الوثيقة</span>
+        </div>
+
+        <ul class="toc-list">
+          <li><a href="#section-1" class="toc-link"><span class="toc-num">1</span> <span class="lang-en">Introduction</span><span class="lang-ar">المقدمة</span></a></li>
+          <li><a href="#section-2" class="toc-link"><span class="toc-num">2</span> <span class="lang-en">Information We Collect</span><span class="lang-ar">المعلومات التي نجمعها</span></a></li>
+          <li><a href="#section-3" class="toc-link"><span class="toc-num">3</span> <span class="lang-en">How We Use Information</span><span class="lang-ar">كيفية استخدام المعلومات</span></a></li>
+          <li><a href="#section-4" class="toc-link"><span class="toc-num">4</span> <span class="lang-en">Data Sharing</span><span class="lang-ar">مشاركة البيانات</span></a></li>
+          <li><a href="#section-5" class="toc-link"><span class="toc-num">5</span> <span class="lang-en">Data Security</span><span class="lang-ar">أمن البيانات</span></a></li>
+          <li><a href="#section-6" class="toc-link"><span class="toc-num">6</span> <span class="lang-en">Children’s Privacy</span><span class="lang-ar">خصوصية الأطفال</span></a></li>
+          <li><a href="#section-7" class="toc-link"><span class="toc-num">7</span> <span class="lang-en">Changes to This Policy</span><span class="lang-ar">التغييرات على السياسة</span></a></li>
+          <li><a href="#section-8" class="toc-link"><span class="toc-num">8</span> <span class="lang-en">Contact Us</span><span class="lang-ar">الاتصال بنا</span></a></li>
+        </ul>
+      </aside>
+
+      <!-- Content Area -->
+      <section class="content-area">
+
+        <!-- Section 1: Introduction -->
+        <article id="section-1" class="policy-card">
+          <div class="card-header">
+            <div class="card-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+            </div>
+            <h2 class="card-title lang-en">1. Introduction</h2>
+            <h2 class="card-title lang-ar">١. مقدمة</h2>
+          </div>
+          
+          <div class="card-body lang-en">
+            <p>
+              <strong>Elite Learn</strong> (“we”, “our”, or “us”) is committed to protecting your privacy. This Privacy Policy explains how we handle your information when you use our mobile application (the “App”), which serves as a companion reader for students who have already enrolled through our website.
+            </p>
+            <div class="callout">
+              <div class="callout-icon">ℹ️</div>
+              <div class="callout-text">
+                We do not offer or process any purchases inside the App, and we do not direct you to buy anything on external platforms.
+              </div>
+            </div>
+          </div>
+
+          <div class="card-body lang-ar">
+            <p>
+              تلتزم منصة <strong>إيليت ليرن (Elite Learn)</strong> ("نحن") بحماية خصوصيتك. توضح سياسة الخصوصية هذه كيفية تعاملنا مع معلوماتك عند استخدام تطبيق الهاتف المحمول الخاص بنا ("التطبيق")، والذي يعمل كتطبيق قارئ مخصص للطلاب المسجلين مسبقًا عبر موقعنا الإلكتروني.
+            </p>
+            <div class="callout">
+              <div class="callout-icon">ℹ️</div>
+              <div class="callout-text">
+                لا نقدم أو نعالج أي عمليات شراء داخل التطبيق، ولا نوجه المستخدمين للشراء عبر منصات خارجية.
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Section 2: Information We Collect -->
+        <article id="section-2" class="policy-card">
+          <div class="card-header">
+            <div class="card-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+            </div>
+            <h2 class="card-title lang-en">2. Information We Collect</h2>
+            <h2 class="card-title lang-ar">٢. المعلومات التي نجمعها</h2>
+          </div>
+
+          <div class="card-body lang-en">
+            <p>
+              We collect only the minimum information necessary to provide you with access to your pre‑purchased educational content:
+            </p>
+            <ul class="feature-list">
+              <li class="feature-item">
+                <span class="feature-bullet">●</span>
+                <div><strong>Account credentials:</strong> When you log in, your email/username and password are transmitted to our server for authentication. We do not store your password on the device.</div>
+              </li>
+              <li class="feature-item">
+                <span class="feature-bullet">●</span>
+                <div><strong>Content progress (if applicable):</strong> The App may remember which lectures you have completed so that you can resume where you left off. This data remains tied to your account and is stored on our servers.</div>
+              </li>
+              <li class="feature-item">
+                <span class="feature-bullet">●</span>
+                <div><strong>Device information:</strong> We do <strong>not</strong> collect precise location, unique device identifiers, or any analytics data. We do not use third‑party tracking tools.</div>
+              </li>
+            </ul>
+            <div class="callout">
+              <div class="callout-icon">💳</div>
+              <div class="callout-text">
+                We <strong>never</strong> collect or process payment details inside the App – all payments are handled on our website outside the App.
+              </div>
+            </div>
+          </div>
+
+          <div class="card-body lang-ar">
+            <p>
+              نقوم بجمع الحد الأدنى من المعلومات اللازمة لتزويدك بالمحتوى التعليمي الذي تملكه مسبقًا:
+            </p>
+            <ul class="feature-list">
+              <li class="feature-item">
+                <span class="feature-bullet">●</span>
+                <div><strong>بيانات حساب المستخدم:</strong> عند تسجيل الدخول، يتم إرسال بريدك الإلكتروني / اسم المستخدم وكلمة المرور إلى خادمنا للتحقق من الهوية. لا نخزن كلمة المرور على الجهاز.</div>
+              </li>
+              <li class="feature-item">
+                <span class="feature-bullet">●</span>
+                <div><strong>تقدمك في المحتوى (إن وجد):</strong> قد يحتفظ التطبيق بتقدمك في المشاهدة أو القراءة لكي تتمكن من الاستئناف من حيث توقفت، وتبقى هذه البيانات مرتبطة بحسابك ومخزنة على خوادمنا.</div>
+              </li>
+              <li class="feature-item">
+                <span class="feature-bullet">●</span>
+                <div><strong>معلومات الجهاز:</strong> <strong>لا</strong> نقوم بجمع الموقع الجغرافي الدقيق، أو معرفات الجهاز الفريدة، أو أي بيانات تحليلية. لا نستخدم أدوات تتبع خارجية.</div>
+              </li>
+            </ul>
+            <div class="callout">
+              <div class="callout-icon">💳</div>
+              <div class="callout-text">
+                <strong>لا</strong> نقوم أبدًا بجمع أو معالجة تفاصيل الدفع داخل التطبيق – تتم جميع عمليات الدفع عبر موقعنا الإلكتروني خارج التطبيق.
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Section 3: How We Use Your Information -->
+        <article id="section-3" class="policy-card">
+          <div class="card-header">
+            <div class="card-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+            </div>
+            <h2 class="card-title lang-en">3. How We Use Your Information</h2>
+            <h2 class="card-title lang-ar">٣. كيفية استخدام معلوماتك</h2>
+          </div>
+
+          <div class="card-body lang-en">
+            <ul class="feature-list">
+              <li class="feature-item">
+                <span class="feature-bullet">✔</span>
+                <div>To authenticate you and give you access to the courses you already own.</div>
+              </li>
+              <li class="feature-item">
+                <span class="feature-bullet">✔</span>
+                <div>To deliver and display the educational content (videos, PDFs, lectures) you are entitled to.</div>
+              </li>
+              <li class="feature-item">
+                <span class="feature-bullet">✔</span>
+                <div>To maintain your learning progress across sessions.</div>
+              </li>
+            </ul>
+            <p>
+              We do <strong>not</strong> use your information for advertising, profiling, or any other commercial purpose.
+            </p>
+          </div>
+
+          <div class="card-body lang-ar">
+            <ul class="feature-list">
+              <li class="feature-item">
+                <span class="feature-bullet">✔</span>
+                <div>للتحقق من هويتك وإتاحة الوصول إلى الدورات التي تملكها.</div>
+              </li>
+              <li class="feature-item">
+                <span class="feature-bullet">✔</span>
+                <div>لعرض المحتوى التعليمي (فيديوهات، ملفات PDF، محاضرات) التي يحق لك الاطلاع عليها.</div>
+              </li>
+              <li class="feature-item">
+                <span class="feature-bullet">✔</span>
+                <div>لحفظ تقدمك عبر الجلسات.</div>
+              </li>
+            </ul>
+            <p>
+              نحن <strong>لا</strong> نستخدم معلوماتك لأغراض إعلانية أو تسويقية أو لإنشاء ملفات شخصية.
+            </p>
+          </div>
+        </article>
+
+        <!-- Section 4: Data Sharing -->
+        <article id="section-4" class="policy-card">
+          <div class="card-header">
+            <div class="card-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+            </div>
+            <h2 class="card-title lang-en">4. Data Sharing</h2>
+            <h2 class="card-title lang-ar">٤. مشاركة البيانات</h2>
+          </div>
+
+          <div class="card-body lang-en">
+            <p>
+              We do <strong>not</strong> sell, trade, or share your personal information with third parties, except when required by law or to protect our rights. All data stays within the Elite Learn infrastructure.
+            </p>
+          </div>
+
+          <div class="card-body lang-ar">
+            <p>
+              نحن <strong>لا</strong> نبيع أو نتبادل أو نشارك معلوماتك الشخصية مع أي طرف ثالث، إلا إذا تطلب القانون ذلك أو لحماية حقوقنا. تبقى جميع البيانات ضمن البنية التقنية لـ Elite Learn.
+            </p>
+          </div>
+        </article>
+
+        <!-- Section 5: Data Security -->
+        <article id="section-5" class="policy-card">
+          <div class="card-header">
+            <div class="card-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+            </div>
+            <h2 class="card-title lang-en">5. Data Security</h2>
+            <h2 class="card-title lang-ar">٥. أمن البيانات</h2>
+          </div>
+
+          <div class="card-body lang-en">
+            <p>
+              We implement appropriate technical and organizational measures to protect your account credentials and progress data against unauthorized access or disclosure. However, no method of transmission over the Internet is 100% secure.
+            </p>
+          </div>
+
+          <div class="card-body lang-ar">
+            <p>
+              نطبق إجراءات تقنية وتنظيمية مناسبة لحماية بيانات حسابك وتقدمك التعليمي من الوصول غير المصرح به أو الإفصاح. ومع ذلك، لا توجد وسيلة نقل عبر الإنترنت آمنة بنسبة 100٪.
+            </p>
+          </div>
+        </article>
+
+        <!-- Section 6: Children's Privacy -->
+        <article id="section-6" class="policy-card">
+          <div class="card-header">
+            <div class="card-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+            </div>
+            <h2 class="card-title lang-en">6. Children’s Privacy</h2>
+            <h2 class="card-title lang-ar">٦. خصوصية الأطفال</h2>
+          </div>
+
+          <div class="card-body lang-en">
+            <p>
+              Our App is intended for use by students of all ages. We do not knowingly collect personal information from children without parental consent. If you are a parent or guardian and believe your child has provided us with personal data, please contact us and we will delete it.
+            </p>
+          </div>
+
+          <div class="card-body lang-ar">
+            <p>
+              تطبيقنا مخصص للطلاب من جميع الأعمار. لا نجمع معلومات شخصية من الأطفال عن قصد دون موافقة الوالدين. إذا كنت ولي أمر وتعتقد أن طفلك قد زودنا ببيانات شخصية، يرجى الاتصال بنا وسنقوم بحذفها.
+            </p>
+          </div>
+        </article>
+
+        <!-- Section 7: Changes to This Policy -->
+        <article id="section-7" class="policy-card">
+          <div class="card-header">
+            <div class="card-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"></path></svg>
+            </div>
+            <h2 class="card-title lang-en">7. Changes to This Policy</h2>
+            <h2 class="card-title lang-ar">٧. التغييرات على هذه السياسة</h2>
+          </div>
+
+          <div class="card-body lang-en">
+            <p>
+              We may update this Privacy Policy from time to time. Any changes will be posted on this page, and if they are significant, we will notify you within the App or by email.
+            </p>
+          </div>
+
+          <div class="card-body lang-ar">
+            <p>
+              قد نُحدّث سياسة الخصوصية هذه من وقت لآخر. سيتم نشر أي تغييرات على هذه الصفحة، وإذا كانت التغييرات جوهرية سنقوم بإشعارك داخل التطبيق أو عبر البريد الإلكتروني.
+            </p>
+          </div>
+        </article>
+
+        <!-- Section 8: Contact Us -->
+        <article id="section-8" class="policy-card">
+          <div class="card-header">
+            <div class="card-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            </div>
+            <h2 class="card-title lang-en">8. Contact Us</h2>
+            <h2 class="card-title lang-ar">٨. الاتصال بنا</h2>
+          </div>
+
+          <div class="card-body lang-en">
+            <p>If you have any questions about this Privacy Policy, please reach out:</p>
+            <div class="contact-grid">
+              <a href="mailto:info@elite-learn.com" class="contact-item">
+                <div class="contact-item-icon">✉</div>
+                <div class="contact-item-text">
+                  <span class="contact-label">Email Support</span>
+                  <span class="contact-value">info@elite-learn.com</span>
+                </div>
+              </a>
+              <a href="tel:+966500382108" class="contact-item">
+                <div class="contact-item-icon">📞</div>
+                <div class="contact-item-text">
+                  <span class="contact-label">Phone Support</span>
+                  <span class="contact-value" dir="ltr">+966 50 038 2108</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="card-body lang-ar">
+            <p>لأي استفسار حول سياسة الخصوصية، يمكنك التواصل معنا عبر:</p>
+            <div class="contact-grid">
+              <a href="mailto:info@elite-learn.com" class="contact-item">
+                <div class="contact-item-icon">✉</div>
+                <div class="contact-item-text">
+                  <span class="contact-label">البريد الإلكتروني</span>
+                  <span class="contact-value">info@elite-learn.com</span>
+                </div>
+              </a>
+              <a href="tel:+966500382108" class="contact-item">
+                <div class="contact-item-icon">📞</div>
+                <div class="contact-item-text">
+                  <span class="contact-label">رقم الهاتف</span>
+                  <span class="contact-value" dir="ltr">+966 50 038 2108</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <ul class="footer-links">
+        <li><a href="https://elite-e-learn-app-front.vercel.app/" target="_blank" rel="noopener noreferrer" class="lang-en">Elite Learn Website</a><a href="https://elite-e-learn-app-front.vercel.app/" target="_blank" rel="noopener noreferrer" class="lang-ar">موقع إيليت ليرن</a></li>
+        <li><a href="#section-1" class="lang-en">Privacy Policy</a><a href="#section-1" class="lang-ar">سياسة الخصوصية</a></li>
+        <li><a href="#section-8" class="lang-en">Support</a><a href="#section-8" class="lang-ar">الدعم الفني</a></li>
+      </ul>
+      <p class="footer-copy lang-en">
+        © 2026 Elite Learn. All rights reserved. Companion reader application for enrolled students.
+      </p>
+      <p class="footer-copy lang-ar">
+        © ٢٠٢٦ إيليت ليرن (Elite Learn). جميع الحقوق محفوظة. تطبيق قارئ تعليمي مخصص للطلاب المسجلين.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    function toggleLanguage() {
+      const html = document.getElementById('html-root');
+      const btnText = document.getElementById('langBtnText');
+      const currentLang = html.getAttribute('lang');
+
+      if (currentLang === 'en') {
+        html.setAttribute('lang', 'ar');
+        html.setAttribute('dir', 'rtl');
+        btnText.textContent = 'English';
+        document.title = 'سياسة الخصوصية | إيليت ليرن (Elite Learn)';
+      } else {
+        html.setAttribute('lang', 'en');
+        html.setAttribute('dir', 'ltr');
+        btnText.textContent = 'العربية';
+        document.title = 'Privacy Policy | Elite Learn - سياسة الخصوصية';
+      }
+    }
+  </script>
+</body>
+</html>
